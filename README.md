@@ -113,7 +113,7 @@ status:      "ᴄᴏᴅɪɴɢ ɪᴅᴇᴀꜱ, ʙᴜɪʟᴅɪɴɢ ᴛʜɪɴɢꜱ,
 ## &nbsp;𝙲𝓸𝓷𝓽𝓬𝓪𝓽 𝙼𝓮
 
 <a href="https://wa.me/94784332268" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
-<a href="https://t.me/chirandlx" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="https://t.me/chirandl" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
 
 <br><br>
 
