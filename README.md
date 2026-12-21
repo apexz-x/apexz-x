@@ -1,39 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=230&section=header&text=𝐂𝓱𝓲𝓻𝓪𝓷%20𝐃𝐋&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Developer%20%7C%20SriLanka&descAlignY=55&descSize=22&descColor=ffffff">
+<img src="assets/banner.svg" width="100%" alt="APEXZ — Smarter. Faster. Better."/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=700&lines=Sri+Lankan+Developer;Full+Stack+Developer;API+Developer;WhatsApp+%26+Telegram+Bot+Developer" alt="Typing SVG" />
-</p>
+<br/>
 
-&nbsp;
-<img src="https://img.shields.io/badge/PROFILE%20VIEWS-00C6FF?style=for-the-badge&logoColor=white" height="26">
-<img src="https://komarev.com/ghpvc/?username=ItzMeKCeY&style=for-the-badge&color=302b63&label=" height="26">
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-ONLINE-brightgreen?style=for-the-badge" height="26">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2600&pause=900&color=00C6FF&center=true&vCenter=true&width=780&lines=Full+Stack+Developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;WhatsApp+Bot+%26+Automation+Developer;API+Developer;Coding+ideas.+Building+things.+Breaking+limits." alt="Typing SVG"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=apexz-x&style=for-the-badge&color=0E4D92&label=PROFILE+VIEWS" height="28"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00C853?style=for-the-badge" height="28"/>
+<img src="https://img.shields.io/badge/SRI+LANKA-%F0%9F%87%B1%F0%9F%87%B0-0B1226?style=for-the-badge" height="28"/>
 
 </div>
 
-<br>
+<br/>
 
 <table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="52%" valign="top">
 
-## 🌀 &nbsp;𝙰𝓫𝓸𝓾𝓽 𝙼𝓮
+### 🌀 About Me
 
 ```yaml
-name:        "Chiran DL"
-alias:       "apexz"
-team:        "Unknowm 🐉"
-my_role:     "ᴡᴇʙꜱɪᴛᴇ ᴅᴇꜱɪɢɴ / ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ / ᴀᴘɪꜱ"
-status:      "ᴄᴏᴅɪɴɢ ɪᴅᴇᴀꜱ, ʙᴜɪʟᴅɪɴɢ ᴛʜɪɴɢꜱ, ʙʀᴇᴀᴋɪɴɢ ʟɪᴍɪᴛꜱ 👾"
+name:     "𝑨𝐩𝐞𝐗'𝒛"
+alias:    "apexz"
+username: "apexz-x"
+from:     "Sri Lanka 🇱🇰"
+role:     "Full Stack / Bot / API Developer"
+focus:    "Automation · APIs · Web Systems"
+motto:    "Smarter. Faster. Better."
 ```
 
 </td>
-<td width="40%" align="center">
+<td width="48%" valign="top">
 
-<img src="http://www.movanest.xyz/nTFIjh.jpg" width="280" style="border-radius:16px; border: 2px solid #00F2FE;">
+### ⚡ What I Build
+
+🤖 **WhatsApp Automation** — multi-session bots, pairing systems, auto-react & channel tools
+
+🔌 **Downloader APIs** — fast scraper APIs with direct download links
+
+🌐 **Web Systems** — dashboards, pairing panels & websites
+
+📱 **Android Apps** — native Kotlin apps & custom keyboards
 
 </td>
 </tr>
@@ -41,68 +51,42 @@ status:      "ᴄᴏᴅɪɴɢ ɪᴅᴇᴀꜱ, ʙᴜɪʟᴅɪɴɢ ᴛʜɪɴɢꜱ,
 
 <div align="center">
 
-╔═══════════════════════════════════════════╗
+## 🛠️ Tech Stack
 
-### 　║ 𝐂𝓱𝓲𝓻𝓪𝓷 &nbsp;|&nbsp; 𝐃𝐋 ║
+**Languages**
 
-╚═══════════════════════════════════════════╝
+<img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,html,css" height="48"/>
 
-</div>
+**Frontend**
 
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="48"/>
 
-<div align="center">
+**Backend & Database**
 
-## &nbsp;𝚌𝓾𝓻𝓻𝓮𝓷𝓽 𝚜𝓴𝓲𝓵𝓵𝓼
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" height="48"/>
 
-<table style="width:100%; border-collapse: collapse; border: none;">
-  <tr>
-    <td align="center" width="50%" style="border: none;">
-      <h6>𝚕𝓪𝓷𝓰𝓾𝓪𝓰𝓮𝓼</h6>
-      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-    </td>
-    <td align="center" width="50%" style="border: none;">
-      <h6>𝚏𝓻𝓪𝓶𝓮𝔀𝓸𝓻𝓴𝓼 & 𝚕𝓲𝓫𝓻𝓪𝓻𝓲𝓮𝓼</h6>
-      <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-      <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB">
-      <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"><br>
-      <img src="https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37">
-      <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white">
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" style="border: none; padding-top: 20px;">
-      <h6>𝚍𝓮𝓹𝓵𝓸𝔂𝓶𝓮𝓷𝓽 & 𝚑𝓸𝓼𝓽𝓲𝓷𝓰𝓼</h6>
-      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white">
-      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white">
-      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-      <img src="https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white">
-    </td>
-    <td align="center" width="50%" style="border: none; padding-top: 20px;">
-      <h6>𝚍𝓮𝓼𝓲𝓰𝓷𝓲𝓷𝓰 𝚝𝓸𝓸𝓵𝓼</h6>
-      <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white">
-      <img src="https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white"><br>
-      <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
-    </td>
-  </tr>
-</table>
+**Tools & Deployment**
 
----
+<img src="https://skillicons.dev/icons?i=git,github,vercel,heroku,docker,vscode,figma" height="48"/>
 
-<div align="center">
+<br/>
 
-## &nbsp;𝚐𝓲𝓽𝓱𝓾𝓫 𝚜𝓽𝓪𝓽𝓼
+## 📊 GitHub Stats
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItzMeKCeY&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F2FE&line=00F2FE&point=ffffff" width="48%">
+<img src="https://github-readme-stats.vercel.app/api?username=apexz-x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF&ring_color=00C6FF" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=apexz-x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF" height="170"/>
 
-<div align="center"> <!-- snake game — requires the workflow described below --><img src="https://raw.githubusercontent.com/ItzMeKCeY/ItzMeKCeY/output/github-contribution-grid-snake-dark.svg" width="92%"> </div>
+<br/>
 
+<img src="https://streak-stats.demolab.com/?user=apexz-x&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF&sideLabels=FFFFFF&dates=8FD8FF" alt="GitHub Streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=apexz-x&theme=react-dark&hide_border=true&bg_color=0D1117&color=00C6FF&line=00C6FF&point=ffffff&area=true&area_color=0E4D92" width="94%" alt="Contribution Activity Graph"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/apexz-x/apexz-x/output/github-contribution-grid-snake-dark.svg" width="94%" alt="Contribution Snake"/>
 
 </div>
 
@@ -110,17 +94,11 @@ status:      "ᴄᴏᴅɪɴɢ ɪᴅᴇᴀꜱ, ʙᴜɪʟᴅɪɴɢ ᴛʜɪɴɢꜱ,
 
 <div align="center">
 
-## &nbsp;𝙲𝓸𝓷𝓽𝓬𝓪𝓽 𝙼𝓮
+### 𝑨𝐩𝐞𝐗'𝒛
 
-<a href="https://wa.me/94784332268" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
-<a href="https://t.me/chirandl" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
+**SMARTER. FASTER. BETTER.**
 
-<br><br>
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0E4D92,100:050B1A&height=110&section=footer" width="100%"/>
 
-<hr>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FACFE,100:00F2FE&height=110&section=footer">
 </div>
